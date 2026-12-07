@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="ExcelDataReader" Version="3.9.0" />
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="7.1.1" />
+    <Compile Include="..\SqlElectionRepository.cs" Link="Data\SqlElectionRepository.cs" />
+    <Compile Include="..\DatabaseConnection.cs" Link="Data\DatabaseConnection.cs" />
+    <Content Include="..\appsettings.json" Link="appsettings.json" CopyToOutputDirectory="PreserveNewest" Condition="Exists('..\appsettings.json')" />
+    <Content Include="..\voters.tsv" Link="voters.tsv" CopyToOutputDirectory="PreserveNewest" Condition="Exists('..\voters.tsv')" />
+    <Content Include="..\STI_COLLEGE_LOGO.png" Link="wwwroot\STI_COLLEGE_LOGO.png" CopyToOutputDirectory="PreserveNewest" Condition="Exists('..\STI_COLLEGE_LOGO.png')" />
+    <Content Include="..\STI_LOGO.png" Link="wwwroot\STI_LOGO.png" CopyToOutputDirectory="PreserveNewest" Condition="Exists('..\STI_LOGO.png')" />
+  </ItemGroup>
+</Project>

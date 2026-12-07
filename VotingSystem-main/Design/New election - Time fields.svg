@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="820" viewBox="0 0 650 820" role="img" aria-labelledby="design-title">
+  <title id="design-title">New election form with optional start and end times</title>
+  <rect width="650" height="820" fill="#f4f6f3"/>
+  <rect x="39" y="13" width="562" height="780" rx="18" fill="#ffffff" stroke="#d7e2f2"/>
+  <g font-family="Arial, sans-serif" fill="#162642">
+    <text x="65" y="85" font-size="40" font-weight="700">New election</text>
+    <text x="65" y="139" font-size="20" fill="#526683">The election starts in Draft.</text>
+
+    <g id="election-name">
+      <text x="65" y="185" font-size="20" font-weight="700">Election name</text>
+      <rect x="65" y="202" width="510" height="52" rx="10" fill="#f8faf8" stroke="#d7e2f2"/>
+      <text x="81" y="235" font-size="20" fill="#657169">Enter a name or choose a club</text>
+    </g>
+    <g id="voter-group">
+      <text x="65" y="293" font-size="20" font-weight="700">Who can vote</text>
+      <rect x="65" y="310" width="510" height="72" rx="10" fill="#f8faf8" stroke="#d7e2f2"/>
+      <text x="91" y="353" font-size="20" fill="#17231e">Tertiary</text>
+      <path d="m559 344 5 5 5-5" fill="none" stroke="#17231e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="school-year">
+      <text x="65" y="421" font-size="20" font-weight="700">School year</text>
+      <rect x="65" y="438" width="510" height="52" rx="10" fill="#f2f5fa" stroke="#d7e2f2"/>
+      <text x="81" y="471" font-size="20" fill="#526683">2026-2027</text>
+    </g>
+
+    <g id="start-fields">
+      <text x="65" y="529" font-size="20" font-weight="700">Start date <tspan font-weight="400">(optional)</tspan></text>
+      <rect x="65" y="546" width="247" height="53" rx="10" fill="#f8faf8" stroke="#d7e2f2"/>
+      <text x="81" y="579" font-size="20" fill="#465970">dd/mm/yyyy</text>
+      <g fill="none" stroke="#314158" stroke-width="1.6">
+        <rect x="275" y="564" width="17" height="16" rx="3"/>
+        <path d="M275 569h17m-13-7v4m9-4v4m-9 8h2m3 0h2"/>
+      </g>
+      <text x="65" y="629" font-size="20" font-weight="700">Start time <tspan font-weight="400">(optional)</tspan></text>
+      <rect x="65" y="646" width="247" height="53" rx="10" fill="#f8faf8" stroke="#d7e2f2"/>
+      <text x="81" y="679" font-size="20" fill="#465970">hh:mm AM/PM</text>
+      <g fill="none" stroke="#314158" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="283.5" cy="672.5" r="8.5"/>
+        <path d="M283.5 668v5l3 2"/>
+      </g>
+    </g>
+    <g id="end-fields">
+      <text x="328" y="529" font-size="20" font-weight="700">End date <tspan font-weight="400">(optional)</tspan></text>
+      <rect x="328" y="546" width="247" height="53" rx="10" fill="#f8faf8" stroke="#d7e2f2"/>
+      <text x="344" y="579" font-size="20" fill="#465970">dd/mm/yyyy</text>
+      <g fill="none" stroke="#314158" stroke-width="1.6">
+        <rect x="538" y="564" width="17" height="16" rx="3"/>
+        <path d="M538 569h17m-13-7v4m9-4v4m-9 8h2m3 0h2"/>
+      </g>
+      <text x="328" y="629" font-size="20" font-weight="700">End time <tspan font-weight="400">(optional)</tspan></text>
+      <rect x="328" y="646" width="247" height="53" rx="10" fill="#f8faf8" stroke="#d7e2f2"/>
+      <text x="344" y="679" font-size="20" fill="#465970">hh:mm AM/PM</text>
+      <g fill="none" stroke="#314158" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="546.5" cy="672.5" r="8.5"/>
+        <path d="M546.5 668v5l3 2"/>
+      </g>
+    </g>
+
+    <text x="65" y="725" font-size="15" fill="#526683">Philippine time (UTC+8)</text>
+    <g id="form-actions" font-size="17" font-weight="700">
+      <rect x="333" y="731" width="94" height="46" rx="10" fill="#ffffff" stroke="#d7e2f2"/>
+      <text x="380" y="760" text-anchor="middle" fill="#214a83">Cancel</text>
+      <rect x="442" y="731" width="133" height="46" rx="10" fill="#214a83"/>
+      <text x="508.5" y="760" text-anchor="middle" fill="#ffffff">Create draft</text>
+    </g>
+  </g>
+</svg>

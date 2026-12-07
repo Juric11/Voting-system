@@ -1,0 +1,5 @@
+{
+  "ConnectionStrings": {
+    "ElectionDatabase": "Server=(localdb)\\MSSQLLocalDB;Database=STICollegeElectionDB;Integrated Security=true;Encrypt=true;TrustServerCertificate=true"
+  }
+}

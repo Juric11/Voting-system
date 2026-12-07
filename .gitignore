@@ -1,0 +1,42 @@
+# Local IDE and tool state
+.vs/
+.vscode/
+.idea/
+.codex/
+.aws/
+*.user
+*.suo
+
+# .NET build and test output
+[Bb]in/
+[Oo]bj/
+artifacts/
+TestResults/
+*.log
+
+# Secrets and machine-local configuration
+.env
+.env.*
+!.env.example
+appsettings*.json
+!appsettings*.example.json
+*.pfx
+*.p12
+*.pem
+*.key
+secrets.json
+DataProtection-Keys/
+
+# Local election data, exports, and uploaded candidate photos
+**/wwwroot/uploads/
+voters.tsv
+*.csv
+*.xls
+*.xlsx
+!VotingSystem-main/StiElection.Web/wwwroot/candidate-template.xls
+*.db
+*.sqlite
+*.sqlite3
+*.mdf
+*.ldf
+*.bak
